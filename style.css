@@ -376,3 +376,16 @@ footer p {
     box-shadow: 0 0 25px rgba(212, 175, 55, 0.6);
 }
 
+
+
+.post-meta .post-author {
+    color: var(--text-main);
+    text-decoration: none;
+    border-bottom: 1px dotted rgba(212, 175, 55, 0.5);
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.post-meta a.post-author:hover {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}

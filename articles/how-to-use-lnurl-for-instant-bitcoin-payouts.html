@@ -6,8 +6,24 @@
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <link rel="icon" href="../favicon.png" type="image/png">
     <link rel="shortcut icon" href="../favicon.ico">
-    <title>How to Use LNURL for Instant Bitcoin Payouts: A Rancher’s Guide to Lightning - Dutton Blog</title>
-    <meta name="description" content="Tired of waiting for bank settlements? Learn how to use LNURL for instant bitcoin payouts to streamline your payments with this practical guide from the ranch.">
+    <title>How to Use LNURL for Lightning Payouts | Dutton Blog</title>
+    <meta name="description" content="Learn how LNURL-withdraw and LNURL-pay simplify Bitcoin Lightning payouts and QR-code wallet interactions without manual invoice copy-pasting.">
+    <meta name="author" content="Mehul Sharma (Alucard Dutton)">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://blog.duttonrewards.tech/articles/how-to-use-lnurl-for-instant-bitcoin-payouts.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Dutton Blog">
+    <meta property="og:title" content="How to Use LNURL for Lightning Payouts | Dutton Blog">
+    <meta property="og:description" content="Learn how LNURL-withdraw and LNURL-pay simplify Bitcoin Lightning payouts and QR-code wallet interactions without manual invoice copy-pasting.">
+    <meta property="og:url" content="https://blog.duttonrewards.tech/articles/how-to-use-lnurl-for-instant-bitcoin-payouts.html">
+    <meta property="og:image" content="https://blog.duttonrewards.tech/logo.jpg">
+    <meta property="article:published_time" content="2026-06-29">
+    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:author" content="Mehul Sharma">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="How to Use LNURL for Lightning Payouts | Dutton Blog">
+    <meta name="twitter:description" content="Learn how LNURL-withdraw and LNURL-pay simplify Bitcoin Lightning payouts and QR-code wallet interactions without manual invoice copy-pasting.">
+    <meta name="twitter:image" content="https://blog.duttonrewards.tech/logo.jpg">
     
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BR69NGSR4"></script>
@@ -33,15 +49,23 @@
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": "How to Use LNURL for Instant Bitcoin Payouts: A Rancher’s Guide to Lightning",
-      "description": "Tired of waiting for bank settlements? Learn how to use LNURL for instant bitcoin payouts to streamline your payments with this practical guide from the ranch.",
-      "datePublished": "June 29, 2026",
+      "description": "Learn how LNURL-withdraw and LNURL-pay simplify Bitcoin Lightning payouts and QR-code wallet interactions without manual invoice copy-pasting.",
+      "datePublished": "2026-06-29",
+      "dateModified": "2026-12-24",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://blog.duttonrewards.tech/articles/how-to-use-lnurl-for-instant-bitcoin-payouts.html"
+      },
       "author": {
-        "@type": "Organization",
-        "name": "Dutton & Co."
+        "@type": "Person",
+        "name": "Mehul Sharma",
+        "alternateName": "Alucard Dutton",
+        "url": "https://duttonco.tech/founder"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Dutton Blog",
+        "name": "Dutton & Co.",
+        "url": "https://duttonco.tech/",
         "logo": {
           "@type": "ImageObject",
           "url": "https://blog.duttonrewards.tech/logo.jpg"
@@ -60,8 +84,8 @@
             </a>
             <nav class="nav-links">
                 <a href="../index.html">Articles</a>
-                <a href="https://duttonrewards.tech" target="_blank">Dutton Rewards</a>
-                <a href="https://theranch.duttonrewards.tech" target="_blank">The Ranch</a>
+                <a href="https://duttonrewards.tech" target="_blank" rel="noopener noreferrer">Dutton Rewards</a>
+                <a href="https://ranch.duttonco.tech" target="_blank" rel="noopener noreferrer">The Ranch</a>
             </nav>
         </div>
     </header>
@@ -100,7 +124,7 @@
             <div class="content-area">
                 <article>
                     <header class="article-header">
-                        <div class="post-meta">Published on June 29, 2026</div>
+                        <div class="post-meta">By <a href="https://duttonco.tech/founder" target="_blank" rel="noopener noreferrer" class="post-author">Mehul Sharma</a> (Dutton &amp; Co.) &bull; Published <time datetime="2026-06-29">June 29, 2026</time> &bull; Updated <time datetime="2026-12-24">December 24, 2026</time></div>
                         <h1>How to Use LNURL for Instant Bitcoin Payouts: A Rancher’s Guide to Lightning</h1>
                     </header>
                     
@@ -132,10 +156,12 @@
 <h3>1. Choose a Lightning-Ready Wallet</h3>
 <p>You need a wallet that supports the LNURL protocol. We generally recommend non-custodial options like <strong>Breez</strong>, <strong>Phoenix</strong>, or <strong>Zeus</strong>. These wallets allow you to maintain full control of your keys while providing an intuitive interface for LNURL features.</p>
 <h3>2. Configure Your "Lightning Address"</h3>
-<p>Many modern wallets allow you to create a "Lightning Address" (it looks like an email address, e.g., <code>dutton@lightning.com</code>). This is actually an LNURL-pay endpoint. 
-*   Open your wallet settings.
-*   Look for "Lightning Address" or "LNURL."
-*   Follow the prompts to register your handle.</p>
+<p>Many modern wallets allow you to create a "Lightning Address" (it looks like an email address, e.g., <code>dutton@lightning.com</code>). This is actually an LNURL-pay endpoint.</p>
+<ul>
+<li>Open your wallet settings.</li>
+<li>Look for "Lightning Address" or "LNURL."</li>
+<li>Follow the prompts to register your handle.</li>
+</ul>
 <h3>3. Generate Your Pay Link</h3>
 <p>Once your address is set, you don’t need to create a new invoice for every transaction. You simply give that handle or the corresponding LNURL QR code to the person paying you. They input the amount, hit send, and the bitcoin hits your wallet instantly.</p>
 <h3>4. Verify the Settlement</h3>
@@ -163,10 +189,10 @@
 
                     <!-- Author Box for E-E-A-T Compliance -->
                     <div class="author-box" style="margin-top: 4rem; border-top: 1px solid var(--border); padding-top: 2rem; display: flex; gap: 1.5rem; align-items: center; background-color: var(--bg-alt); padding: 2rem; border-radius: 8px;">
-                        <img src="../logo.jpg" alt="Dutton & Co." style="width: 80px; height: 80px; border-radius: 50%; border: 2px solid var(--primary); object-fit: cover;">
+                        <img src="../logo.jpg" alt="Mehul Sharma — Dutton &amp; Co." style="width: 80px; height: 80px; border-radius: 50%; border: 2px solid var(--primary); object-fit: cover;">
                         <div>
-                            <h4 style="color: var(--primary); font-family: var(--font-heading); margin-bottom: 0.25rem; font-size: 1.2rem; font-weight: 700;">Written by Dutton & Co.</h4>
-                            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin: 0;">Written by the Dutton & Co. Editorial Team. Dutton & Co. is a leading private enterprise bridging traditional western lifestyle businesses with decentralized technology, Bitcoin micro-earnings, and digital rewards programs.</p>
+                            <h4 style="color: var(--primary); font-family: var(--font-heading); margin-bottom: 0.25rem; font-size: 1.2rem; font-weight: 700;">Written by <a href="https://duttonco.tech/founder" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">Mehul Sharma</a> &amp; Dutton &amp; Co.</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin: 0;">Published by <a href="https://duttonco.tech/founder" target="_blank" rel="noopener noreferrer" style="color: var(--text-main);">Mehul Sharma (Alucard Dutton)</a> and the Dutton &amp; Co. Editorial Team covering Bitcoin, the Lightning Network, crypto education, and digital tools.</p>
                         </div>
                     </div>
                 </article>
@@ -183,7 +209,7 @@
                 <!-- Direct Link Call to Action (Ad #1) -->
                 <div class="sidebar-ad-card">
                     <span class="sidebar-ad-title">Exclusive Offer</span>
-                    <a href="https://www.effectivecpmnetwork.com/u0528rs0e?key=6fe10f6c3b9ec7f88bb1c11612d9177c" target="_blank" class="ranch-rewards-cta">🎁 Claim Free Ranch Points!</a>
+                    <a href="https://www.effectivecpmnetwork.com/u0528rs0e?key=6fe10f6c3b9ec7f88bb1c11612d9177c" target="_blank" rel="noopener noreferrer" class="ranch-rewards-cta">🎁 Claim Free Ranch Points!</a>
                 </div>
                 
                 <!-- 300x250 Medium Rectangle Ad (Ad #3) -->
@@ -222,8 +248,9 @@
     <footer>
         <div class="container" style="display: flex; flex-direction: column; gap: 0.75rem; align-items: center;">
             <div class="footer-links" style="display: flex; gap: 1.5rem; font-size: 0.9rem; margin-bottom: 0.25rem;">
-                <a href="https://duttonrewards.tech" target="_blank" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">Dutton Rewards</a>
-                <a href="https://theranch.duttonrewards.tech" target="_blank" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">The Ranch App</a>
+                <a href="https://duttonrewards.tech" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">Dutton Rewards</a>
+                <a href="https://ranch.duttonco.tech" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">The Ranch</a>
+                <a href="https://duttonco.tech" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">Dutton &amp; Co.</a>
             </div>
             <p style="margin: 0;">&copy; 2026 Dutton Blog. All rights reserved.</p>
             <p style="font-size: 0.75rem; color: #555; margin: 0;">blog.duttonrewards.tech</p>

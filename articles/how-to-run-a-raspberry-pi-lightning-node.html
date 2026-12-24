@@ -6,8 +6,24 @@
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <link rel="icon" href="../favicon.png" type="image/png">
     <link rel="shortcut icon" href="../favicon.ico">
-    <title>How to Run a Raspberry Pi Lightning Node: A Rancher’s Guide to Digital Sovereignty - Dutton Blog</title>
-    <meta name="description" content="Running a Bitcoin Lightning node on a Raspberry Pi is the ultimate way to secure your financial sovereignty. Here is our ranch-tested guide on how to get started.">
+    <title>Run a Raspberry Pi Lightning Node | Dutton Blog</title>
+    <meta name="description" content="Learn how to run a Bitcoin Lightning node on a Raspberry Pi, including hardware requirements, channel backups, and home network security.">
+    <meta name="author" content="Mehul Sharma (Alucard Dutton)">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://blog.duttonrewards.tech/articles/how-to-run-a-raspberry-pi-lightning-node.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Dutton Blog">
+    <meta property="og:title" content="Run a Raspberry Pi Lightning Node | Dutton Blog">
+    <meta property="og:description" content="Learn how to run a Bitcoin Lightning node on a Raspberry Pi, including hardware requirements, channel backups, and home network security.">
+    <meta property="og:url" content="https://blog.duttonrewards.tech/articles/how-to-run-a-raspberry-pi-lightning-node.html">
+    <meta property="og:image" content="https://blog.duttonrewards.tech/logo.jpg">
+    <meta property="article:published_time" content="2026-06-29">
+    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:author" content="Mehul Sharma">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Run a Raspberry Pi Lightning Node | Dutton Blog">
+    <meta name="twitter:description" content="Learn how to run a Bitcoin Lightning node on a Raspberry Pi, including hardware requirements, channel backups, and home network security.">
+    <meta name="twitter:image" content="https://blog.duttonrewards.tech/logo.jpg">
     
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BR69NGSR4"></script>
@@ -33,15 +49,23 @@
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": "How to Run a Raspberry Pi Lightning Node: A Rancher’s Guide to Digital Sovereignty",
-      "description": "Running a Bitcoin Lightning node on a Raspberry Pi is the ultimate way to secure your financial sovereignty. Here is our ranch-tested guide on how to get started.",
-      "datePublished": "June 29, 2026",
+      "description": "Learn how to run a Bitcoin Lightning node on a Raspberry Pi, including hardware requirements, channel backups, and home network security.",
+      "datePublished": "2026-06-29",
+      "dateModified": "2026-12-24",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://blog.duttonrewards.tech/articles/how-to-run-a-raspberry-pi-lightning-node.html"
+      },
       "author": {
-        "@type": "Organization",
-        "name": "Dutton & Co."
+        "@type": "Person",
+        "name": "Mehul Sharma",
+        "alternateName": "Alucard Dutton",
+        "url": "https://duttonco.tech/founder"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Dutton Blog",
+        "name": "Dutton & Co.",
+        "url": "https://duttonco.tech/",
         "logo": {
           "@type": "ImageObject",
           "url": "https://blog.duttonrewards.tech/logo.jpg"
@@ -60,8 +84,8 @@
             </a>
             <nav class="nav-links">
                 <a href="../index.html">Articles</a>
-                <a href="https://duttonrewards.tech" target="_blank">Dutton Rewards</a>
-                <a href="https://theranch.duttonrewards.tech" target="_blank">The Ranch</a>
+                <a href="https://duttonrewards.tech" target="_blank" rel="noopener noreferrer">Dutton Rewards</a>
+                <a href="https://ranch.duttonco.tech" target="_blank" rel="noopener noreferrer">The Ranch</a>
             </nav>
         </div>
     </header>
@@ -100,7 +124,7 @@
             <div class="content-area">
                 <article>
                     <header class="article-header">
-                        <div class="post-meta">Published on June 29, 2026</div>
+                        <div class="post-meta">By <a href="https://duttonco.tech/founder" target="_blank" rel="noopener noreferrer" class="post-author">Mehul Sharma</a> (Dutton &amp; Co.) &bull; Published <time datetime="2026-06-29">June 29, 2026</time> &bull; Updated <time datetime="2026-12-24">December 24, 2026</time></div>
                         <h1>How to Run a Raspberry Pi Lightning Node: A Rancher’s Guide to Digital Sovereignty</h1>
                     </header>
                     
@@ -127,12 +151,14 @@
 <p>Running a Lightning node does the same for your Bitcoin. It allows you to participate in the Lightning Network—a "layer two" solution that makes Bitcoin payments nearly instantaneous and virtually free. By running your own node, you aren’t just a user; you’re a participant in the infrastructure. You verify your own transactions, maintain your own privacy, and help keep the network decentralized and healthy.</p>
 <h2>The Hardware: Building Your Digital Corral</h2>
 <p>We’ve learned the hard way that cheap equipment leads to expensive problems. Out here, if a piece of machinery breaks, you’re stuck until you can fix it. The same applies to your node. You need reliable hardware.</p>
-<p>To get started, you’ll need:
-*   <strong>Raspberry Pi 4 or 5 (8GB RAM recommended):</strong> Think of this as the engine of your operation.
-*   <strong>1TB+ SSD (Solid State Drive):</strong> Don’t mess around with SD cards for data storage. They’ll burn out faster than a dry-grass fire. Use a high-quality SSD.
-*   <strong>MicroSD card (32GB+):</strong> Only for the operating system.
-*   <strong>Quality Power Supply:</strong> Get the official one. If your power dips, your node drops.
-*   <strong>Ethernet Cable:</strong> Keep it hardwired. Wi-Fi is for guest houses, not for maintaining a node.</p>
+<p>To get started, you’ll need:</p>
+<ul>
+<li><strong>Raspberry Pi 4 or 5 (8GB RAM recommended):</strong> Think of this as the engine of your operation.</li>
+<li><strong>1TB+ SSD (Solid State Drive):</strong> Don’t mess around with SD cards for data storage. They’ll burn out faster than a dry-grass fire. Use a high-quality SSD.</li>
+<li><strong>MicroSD card (32GB+):</strong> Only for the operating system.</li>
+<li><strong>Quality Power Supply:</strong> Get the official one. If your power dips, your node drops.</li>
+<li><strong>Ethernet Cable:</strong> Keep it hardwired. Wi-Fi is for guest houses, not for maintaining a node.</li>
+</ul>
 <h2>Software Setup: Keeping It Simple</h2>
 <p>We don’t need to reinvent the wheel. We recommend using a pre-packaged software suite like <strong>Umbrel</strong>, <strong>RaspiBlitz</strong>, or <strong>Start9</strong>. </p>
 <p>These platforms are like a good tractor—they come with everything you need to get the job done without requiring you to be a master mechanic. They handle the complexity of downloading the Bitcoin blockchain and managing the Lightning channel connections so you can focus on the management side of things.</p>
@@ -163,10 +189,10 @@
 
                     <!-- Author Box for E-E-A-T Compliance -->
                     <div class="author-box" style="margin-top: 4rem; border-top: 1px solid var(--border); padding-top: 2rem; display: flex; gap: 1.5rem; align-items: center; background-color: var(--bg-alt); padding: 2rem; border-radius: 8px;">
-                        <img src="../logo.jpg" alt="Dutton & Co." style="width: 80px; height: 80px; border-radius: 50%; border: 2px solid var(--primary); object-fit: cover;">
+                        <img src="../logo.jpg" alt="Mehul Sharma — Dutton &amp; Co." style="width: 80px; height: 80px; border-radius: 50%; border: 2px solid var(--primary); object-fit: cover;">
                         <div>
-                            <h4 style="color: var(--primary); font-family: var(--font-heading); margin-bottom: 0.25rem; font-size: 1.2rem; font-weight: 700;">Written by Dutton & Co.</h4>
-                            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin: 0;">Written by the Dutton & Co. Editorial Team. Dutton & Co. is a leading private enterprise bridging traditional western lifestyle businesses with decentralized technology, Bitcoin micro-earnings, and digital rewards programs.</p>
+                            <h4 style="color: var(--primary); font-family: var(--font-heading); margin-bottom: 0.25rem; font-size: 1.2rem; font-weight: 700;">Written by <a href="https://duttonco.tech/founder" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">Mehul Sharma</a> &amp; Dutton &amp; Co.</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin: 0;">Published by <a href="https://duttonco.tech/founder" target="_blank" rel="noopener noreferrer" style="color: var(--text-main);">Mehul Sharma (Alucard Dutton)</a> and the Dutton &amp; Co. Editorial Team covering Bitcoin, the Lightning Network, crypto education, and digital tools.</p>
                         </div>
                     </div>
                 </article>
@@ -183,7 +209,7 @@
                 <!-- Direct Link Call to Action (Ad #1) -->
                 <div class="sidebar-ad-card">
                     <span class="sidebar-ad-title">Exclusive Offer</span>
-                    <a href="https://www.effectivecpmnetwork.com/u0528rs0e?key=6fe10f6c3b9ec7f88bb1c11612d9177c" target="_blank" class="ranch-rewards-cta">🎁 Claim Free Ranch Points!</a>
+                    <a href="https://www.effectivecpmnetwork.com/u0528rs0e?key=6fe10f6c3b9ec7f88bb1c11612d9177c" target="_blank" rel="noopener noreferrer" class="ranch-rewards-cta">🎁 Claim Free Ranch Points!</a>
                 </div>
                 
                 <!-- 300x250 Medium Rectangle Ad (Ad #3) -->
@@ -222,8 +248,9 @@
     <footer>
         <div class="container" style="display: flex; flex-direction: column; gap: 0.75rem; align-items: center;">
             <div class="footer-links" style="display: flex; gap: 1.5rem; font-size: 0.9rem; margin-bottom: 0.25rem;">
-                <a href="https://duttonrewards.tech" target="_blank" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">Dutton Rewards</a>
-                <a href="https://theranch.duttonrewards.tech" target="_blank" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">The Ranch App</a>
+                <a href="https://duttonrewards.tech" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">Dutton Rewards</a>
+                <a href="https://ranch.duttonco.tech" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">The Ranch</a>
+                <a href="https://duttonco.tech" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;">Dutton &amp; Co.</a>
             </div>
             <p style="margin: 0;">&copy; 2026 Dutton Blog. All rights reserved.</p>
             <p style="font-size: 0.75rem; color: #555; margin: 0;">blog.duttonrewards.tech</p>
